@@ -1,0 +1,125 @@
+.kalender{
+    position: relative;
+    max-width: 900px;
+    margin: auto;
+}
+
+.kalender img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.headline{
+    position: absolute;
+
+    top: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+}
+.headline h1{
+    color:gold;
+    font-size: 18px;
+    text-shadow: 0px 0px 5px white;
+
+    text-align: center;
+    
+}
+.door{
+    position: absolute;
+    width: 9%;
+    height: 5%;
+    background-color: red;
+    opacity:0.5;
+    border: none;
+    cursor: pointer;
+}
+.door1{
+    top: 49%;
+    left: 36%;
+}
+.door2{
+    top: 73%;
+    left: 59%;
+    height: 4%;
+    width: 8%;
+}
+.door3{
+    top: 59%;
+    left: 46%;
+    height: 4%;
+    width: 9%;   
+}
+.door4{
+    top: 73%;
+    left: 27%;
+    height: 4%;
+    width: 8%;
+}
+.door5{
+    top: 50%;
+    left: 56%;
+    height: 4%;
+    width: 9%;
+}
+.door6{
+    top: 29%;
+    left: 45%;
+    height: 5%;
+    width: 9%;
+}
+.door7{
+    
+}
+.door8{
+    
+}
+.door9{
+    
+}
+.door10{
+    
+}
+.door11{
+    
+}
+.door12{
+    
+}
+.door13{
+    
+}
+.door14{
+    
+}
+.door15{
+    
+}
+.door16{
+    
+}
+.door17{
+    
+}
+.door18{
+    
+}
+.door19{
+    
+}
+.door20{
+    
+}
+.door21{
+    
+}
+.door22{
+    
+}
+.door23{
+    
+}
+.door24{
+    
+}
