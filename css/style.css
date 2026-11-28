@@ -36,8 +36,10 @@
     cursor: pointer;
 }
 .door1{
-    top: 49%;
+    top: 50%;
     left: 36%;
+    height: 4%;
+    width: 9%;
 }
 .door2{
     top: 73%;
@@ -58,8 +60,8 @@
     width: 8%;
 }
 .door5{
-    top: 50%;
-    left: 56%;
+    top: 40%;
+    left: 51%;
     height: 4%;
     width: 9%;
 }
@@ -70,56 +72,110 @@
     width: 9%;
 }
 .door7{
-    
+    top: 74%;
+    left: 36%;
+    height: 3%;
+    width: 8%;   
 }
 .door8{
-    
+    top: 78%;
+    left: 32%;
+    height: 3%;
+    width: 8%;
 }
 .door9{
-    
+    top: 74%;
+    left: 68%;
+    height: 3%;
+    width: 8%;
 }
 .door10{
-    
+    top: 82%;
+    left: 23%;
+    height: 3%;
+    width: 8%;
 }
 .door11{
-    
+    top: 82%;
+    left: 32%;
+    height: 3%;
+    width: 8%;
 }
 .door12{
-    
+    top: 78%;
+    left: 23%;
+    height: 3%;
+    width: 8%;
 }
 .door13{
-    
+    top: 58%;
+    left: 32%;
+    height: 4%;
+    width: 8%;
 }
 .door14{
-    
+    top: 78%;
+    left: 63%;
+    height: 3%;
+    width: 8%;   
 }
 .door15{
-    
+    top: 82%;
+    left: 63%;
+    height: 3%;
+    width: 8%;
 }
 .door16{
-    
+    top: 78%;
+    left: 72%;
+    height: 3%;
+    width: 8%;
 }
 .door17{
-    
+    top: 35%;
+    left: 45%;
+    height: 4%;
+    width: 9%;
 }
 .door18{
-    
+    top: 50%;
+    left: 46%;
+    height: 4%;
+    width: 9%;    
 }
 .door19{
-    
+    top: 59%;
+    left: 61%;
+    height: 4%;
+    width: 9%;      
 }
 .door20{
-    
+    top: 50%;
+    left: 56%;
+    height: 4%;
+    width: 9%;    
 }
 .door21{
-    
+    top: 82%;
+    left: 72%;
+    height: 3%;
+    width: 8%;
 }
 .door22{
-    
+    top: 64%;
+    left: 46%;
+    height: 3%;
+    width: 9%;
 }
 .door23{
-    
+    top: 40%;
+    left: 40%;
+    height: 4%;
+    width: 9%;    
 }
 .door24{
-    
+    top: 73%;
+    left: 45%;
+    height: 12%;
+    width: 12%;    
 }
