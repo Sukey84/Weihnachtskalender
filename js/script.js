@@ -106,6 +106,7 @@ doors.forEach((door) => {
                 "/videos/VID-20260802-WA0015.mp4";
 
             modalVideo.load();
+            modalVideo.play();
 
             modalTitle.textContent =
                 "Nicht schummeln 😄";
@@ -139,16 +140,28 @@ doors.forEach((door) => {
             return;
         }
 
-        modalVideo.pause();
+        if (daten.typ === "video") {
 
-        modalVideo.style.display =
-            "none";
+            modalImage.style.display = "none";
 
-        modalImage.style.display =
-            "block";
+            modalVideo.style.display = "block";
 
-        modalImage.src =
-            daten.bild;
+            modalVideoSource.src = daten.video;
+
+            modalVideo.load();
+
+            modalVideo.play();
+
+        } else {
+
+            modalVideo.pause();
+
+            modalVideo.style.display = "none";
+
+            modalImage.style.display = "block";
+
+            modalImage.src = daten.bild;
+        }
 
         modalTitle.textContent =
             daten.titel;
