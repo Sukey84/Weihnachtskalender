@@ -1,12 +1,121 @@
 {
     "1": {
-        "typ": "bild",
         "titel": "Willkommen ❤️",
         "bild": "/images/Tag1.jpg",
         "text": "Hallo Papa, schön dass du jetzt mal mit dem Kalender dran bist. Ich hoffe er macht dir genauso viel Freude wie uns das Basteln und Befüllen gemacht hat."
     },
     "2": {
         "titel": "Tag 2 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Küss mich, ich bin ein Weihnachtsfrosch."
+    },
+    "3": {
+        "titel": "Tag 3 🎄",
+        "bild": "/images/Tag3.jpg",
+        "text": "Ich muss mit Flöckchen auf den Schnee warten."
+    },
+    "4": {
+        "titel": "Tag 4 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "5": {
+        "titel": "Tag 5 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "6": {
+        "titel": "Tag 6 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "7": {
+        "titel": "Tag 7 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "8": {
+        "titel": "Tag 8 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "9": {
+        "titel": "Tag 9 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "10": {
+        "titel": "Tag 10 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "11": {
+        "titel": "Tag 11 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "12": {
+        "titel": "Tag 12 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "13": {
+        "titel": "Tag 13 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "14": {
+        "titel": "Tag 14 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "15": {
+        "titel": "Tag 15 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "16": {
+        "titel": "Tag 16 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "17": {
+        "titel": "Tag 17 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "18": {
+        "titel": "Tag 18 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "19": {
+        "titel": "Tag 19 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "20": {
+        "titel": "Tag 20 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "21": {
+        "titel": "Tag 21 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "22": {
+        "titel": "Tag 22 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "23": {
+        "titel": "Tag 23 🎄",
+        "bild": "/images/Tag2.jpg",
+        "text": "Heute wartet die nächste Überraschung auf dich."
+    },
+    "24": {
+        "titel": "Tag 24 🎄",
         "bild": "/images/Tag2.jpg",
         "text": "Heute wartet die nächste Überraschung auf dich."
     }
