@@ -180,17 +180,26 @@
     width: 12%;    
 }
 .modal{
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
+    display:none;
 
-    width: 100%;
-    height: 100%;
+    position:fixed;
+    top:0;
+    left:0;
 
-    background:rgba(0, 0, 0, 0.8);
+    width:100%;
+    height:100%;
 
-    z-index: 999;
+    background:rgba(0,0,0,0.8);
+
+    z-index:999;
+
+    opacity:0;
+
+    transition:opacity 0.4s ease;
+}
+.modal.show{
+    display:block;
+    opacity:1;
 }
 .modal-content{
 
@@ -206,12 +215,24 @@
     border-radius:10px;
 
     text-align:center;
+
+    transform:translateY(30px);
+
+    transition:transform 0.4s ease;
+}
+.modal.show .modal-content{
+    transform:translateY(0);
 }
 
 .modal-content img{
 
     width:100%;
 
+    border-radius:10px;
+}
+
+#modal-video{
+    width:100%;
     border-radius:10px;
 }
 

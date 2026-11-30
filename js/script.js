@@ -1,5 +1,29 @@
+let tuerchenDaten = {};
+
+fetch("/data/tuerchen.json")
+    .then((response) => response.json())
+    .then((data) => {
+
+        tuerchenDaten = data;
+
+        console.log(
+            "JSON erfolgreich geladen"
+        );
+
+        console.log(
+            tuerchenDaten
+        );
+
+    });
+
 const modal =
     document.getElementById("modal");
+
+const modalVideo =
+    document.getElementById("modal-video");
+
+const modalVideoSource =
+    document.getElementById("modal-video-source");
 
 const modalImage =
     document.getElementById("modal-image");
@@ -17,18 +41,38 @@ closeModal.addEventListener(
     "click",
     () => {
 
-        modal.style.display =
-            "none";
+        modalVideo.pause();
+
+        modal.classList.remove(
+            "show"
+        );
+
+        setTimeout(() => {
+
+            modal.style.display =
+                "none";
+
+        }, 400);
 
     }
 );
 
 const heute = new Date();
 
-// const tag = heute.getDate();
-const tag =1;
-// const monat = heute.getMonth(); 
+//
+// Testwerte
+//
+
+const tag = 1;
 const monat = 11;
+
+//
+// Später wieder aktivieren:
+//
+// const tag = heute.getDate();
+// const monat = heute.getMonth();
+//
+
 const doors =
     document.querySelectorAll(".door");
 
@@ -37,41 +81,91 @@ doors.forEach((door) => {
     door.addEventListener("click", () => {
 
         const tuerNummer =
-            Number(door.dataset.door);
+            Number(
+                door.dataset.door
+            );
 
         if (monat !== 11) {
 
             alert(
-                "Der Adventskalender ist noch nicht gestartet."
+                "Derzeit wird noch am Kalender gearbeitet."
             );
 
             return;
         }
 
-        if (tuerNummer <= tag) {
+        if (tuerNummer > tag) {
 
-            if (tuerNummer === 1) {
+            modalImage.style.display =
+                "none";
 
-                modalImage.src =
-                    "/images/Tag1.jpg";
+            modalVideo.style.display =
+                "block";
 
-                modalTitle.textContent =
-                    "Willkommen ❤️";
+            modalVideoSource.src =
+                "/videos/VID-20260802-WA0015.mp4";
 
-                modalText.textContent =
-                    "Hallo Papa, schön dass du jetzt mal mit dem Kalender dran bist. Ich hoffe er macht dir genauso viel Freude wie uns das Basteln und Befüllen gemacht hat.";
+            modalVideo.load();
 
-                modal.style.display =
-                    "block";
-            }
+            modalTitle.textContent =
+                "Nicht schummeln 😄";
 
-        } else {
+            modalText.textContent =
+                "Hallo Papa. Sei nicht so neugierig. Die Überraschung wartet noch auf ihren großen Tag. 🎄✨";
+
+            modal.style.display =
+                "block";
+
+            setTimeout(() => {
+
+                modal.classList.add(
+                    "show"
+                );
+
+            }, 10);
+
+            return;
+        }
+
+        const daten =
+            tuerchenDaten[tuerNummer];
+
+        if (!daten) {
 
             alert(
-                "Dieses Türchen ist noch gesperrt."
+                "Für dieses Türchen wurden noch keine Inhalte hinterlegt."
             );
 
+            return;
         }
+
+        modalVideo.pause();
+
+        modalVideo.style.display =
+            "none";
+
+        modalImage.style.display =
+            "block";
+
+        modalImage.src =
+            daten.bild;
+
+        modalTitle.textContent =
+            daten.titel;
+
+        modalText.textContent =
+            daten.text;
+
+        modal.style.display =
+            "block";
+
+        setTimeout(() => {
+
+            modal.classList.add(
+                "show"
+            );
+
+        }, 10);
 
     });
 
