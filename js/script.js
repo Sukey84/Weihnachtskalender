@@ -1,6 +1,6 @@
 let tuerchenDaten = {};
 
-fetch("/data/tuerchen.json")
+fetch("data/tuerchen.json")
     .then((response) => response.json())
     .then((data) => {
 
@@ -42,6 +42,7 @@ closeModal.addEventListener(
     () => {
 
         modalVideo.pause();
+        modalVideo.currentTime = 0;
 
         modal.classList.remove(
             "show"
@@ -103,7 +104,7 @@ doors.forEach((door) => {
                 "block";
 
             modalVideoSource.src =
-                "/videos/VID-20260802-WA0015.mp4";
+                "videos/VID-20260802-WA0015.mp4";
 
             modalVideo.load();
             modalVideo.play();
