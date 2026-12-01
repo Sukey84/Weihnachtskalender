@@ -258,14 +258,24 @@
 }
 
 .footer-bild{
-
     display:block;
 
     width:100%;
 
-    max-width:800px;
+    margin:0;
 
-    margin-top:-5px;
+    padding:0;
+}
+
+.gruss{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:1.2rem;
+
+    padding:20px;
 }
 body{
     background-color: #9c764f;
