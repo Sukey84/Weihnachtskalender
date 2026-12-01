@@ -256,3 +256,17 @@
 
     cursor:pointer;
 }
+
+.footer-bild{
+
+    display:block;
+
+    width:100%;
+
+    max-width:800px;
+
+    margin-top:-5px;
+}
+body{
+    background-color: #9c764f;
+}
