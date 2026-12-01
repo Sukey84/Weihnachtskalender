@@ -208,6 +208,10 @@
     width:90%;
     max-width:600px;
 
+    max-height:90vh;
+
+    overflow-y:auto;
+
     margin:50px auto;
 
     padding:20px;
@@ -215,13 +219,6 @@
     border-radius:10px;
 
     text-align:center;
-
-    transform:translateY(30px);
-
-    transition:transform 0.4s ease;
-}
-.modal.show .modal-content{
-    transform:translateY(0);
 }
 
 .modal-content img{
@@ -233,6 +230,11 @@
 
 #modal-video{
     width:100%;
+
+    max-height:60vh;
+
+    object-fit:contain;
+
     border-radius:10px;
 }
 
