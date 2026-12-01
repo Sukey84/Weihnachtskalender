@@ -63,15 +63,14 @@ const heute = new Date();
 //
 // Testwerte
 //
-
-const tag = 24;
-const monat = 11;
+//const tag = 24;
+//const monat = 11;
 
 //
 // Später wieder aktivieren:
 //
-// const tag = heute.getDate();
-// const monat = heute.getMonth();
+const tag = heute.getDate();
+const monat = heute.getMonth();
 //
 
 const doors =
