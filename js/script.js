@@ -57,22 +57,26 @@ closeModal.addEventListener(
 
     }
 );
+//Nach dem Test entfernen
+
+const TESTMODUS = true;
 
 const heute = new Date();
 
-//
-// Testwerte
-//
+const tag =
+    TESTMODUS ? 24 : heute.getDate();
 
-//const tag = 4;
-//const monat = 11;
+const monat =
+    TESTMODUS ? 11 : heute.getMonth();
 
-//
-// Später wieder aktivieren:
-//
-const tag = heute.getDate();
-const monat = heute.getMonth();
-//
+
+// nach dem test wieder hinzufügen
+
+// const heute = new Date();
+
+// const tag = heute.getDate();
+// const monat = heute.getMonth();
+
 
 const doors =
     document.querySelectorAll(".door");
