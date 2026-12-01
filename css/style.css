@@ -225,10 +225,15 @@
 
     width:100%;
 
+    max-height:60vh;
+
+    object-fit:contain;
+
     border-radius:10px;
 }
 
 #modal-video{
+
     width:100%;
 
     max-height:60vh;
