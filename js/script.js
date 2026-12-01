@@ -58,7 +58,7 @@ closeModal.addEventListener(
     }
 );
 
-const heute = new Date();
+
 
 //
 // Testwerte
@@ -69,6 +69,7 @@ const heute = new Date();
 //
 // Später wieder aktivieren:
 //
+const heute = new Date();
 const tag = heute.getDate();
 const monat = heute.getMonth();
 //
